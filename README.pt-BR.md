@@ -115,7 +115,7 @@ iOS 13+ · apenas armazenamento local · linha do tempo determinística baseada 
 
 [lapnito.cz s.r.o.](https://lapnito.cz) — pequeno estúdio independente na República Tcheca.
 - E-mail: tom@lapnito.cz
-- Mais apps iOS: [Lapnito na App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
+- Mais apps iOS: [Lapnito na App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - Mais apps Android: [Lapnito no Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **Aviso:** ferramenta educacional e motivacional, não é aconselhamento médico. Com problemas cardíacos, ansiedade, enxaqueca, gravidez ou mais de 600 mg por dia, consulte um médico antes de parar.

@@ -115,7 +115,7 @@ iOS 13+ · stockage local uniquement · chronologie déterministe basée sur la 
 
 [lapnito.cz s.r.o.](https://lapnito.cz) — petit studio indépendant en République tchèque.
 - E-mail : tom@lapnito.cz
-- Plus d'apps iOS : [Lapnito sur l'App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
+- Plus d'apps iOS : [Lapnito sur l'App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - Plus d'apps Android : [Lapnito sur Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **Avertissement :** outil éducatif et motivationnel, pas un avis médical. En cas de problèmes cardiaques, troubles anxieux, migraine, grossesse ou plus de 600 mg par jour, consultez un médecin avant d'arrêter.

@@ -115,7 +115,7 @@ iOS 13+ · 仅本地存储 · 基于已发表咖啡因药理学的确定性阶�
 
 [lapnito.cz s.r.o.](https://lapnito.cz) — 捷克的小型独立开发工作室。
 - 邮箱：tom@lapnito.cz
-- 更多 iOS 应用：[App Store 上的 Lapnito](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
+- 更多 iOS 应用：[App Store 上的 Lapnito](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - 更多 Android 应用：[Google Play 上的 Lapnito](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **免责声明：** 教育与激励工具，并非医疗建议。如有心脏疾病、焦虑症、偏头痛史、怀孕或每日摄入超过 600 毫克咖啡因，戒断前请咨询医生。

@@ -117,7 +117,7 @@ iOS 13+ · solo almacenamiento local · cronología determinista basada en farma
 
 [lapnito.cz s.r.o.](https://lapnito.cz) — estudio independiente en la República Checa. Apps sin anuncios y centradas en la privacidad.
 - Correo: tom@lapnito.cz
-- Más apps iOS: [Lapnito en el App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
+- Más apps iOS: [Lapnito en el App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - Más apps Android: [Lapnito en Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **Aviso:** herramienta educativa y de motivación, no es consejo médico. Con problemas cardíacos, ansiedad, migrañas, embarazo o más de 600 mg/día, consulta a un médico antes de dejarlo.

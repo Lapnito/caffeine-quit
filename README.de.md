@@ -115,7 +115,7 @@ iOS 13+ · nur lokale Speicherung · deterministische Zeitleiste basierend auf p
 
 [lapnito.cz s.r.o.](https://lapnito.cz) — kleines unabhängiges Studio in Tschechien.
 - E-Mail: tom@lapnito.cz
-- Mehr iOS-Apps: [Lapnito im App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203)
+- Mehr iOS-Apps: [Lapnito im App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - Mehr Android-Apps: [Lapnito bei Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **Hinweis:** Bildungs- und Motivationswerkzeug, keine medizinische Beratung. Bei Herzerkrankungen, Angststörungen, Migräne, Schwangerschaft oder mehr als 600 mg täglich vorher einen Arzt konsultieren.
