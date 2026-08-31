@@ -120,6 +120,41 @@ iOS 13+ · solo almacenamiento local · cronología determinista basada en farma
 - Más apps iOS: [Lapnito en el App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - Más apps Android: [Lapnito en Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
+## Metadatos Schema.org (para motores de búsqueda con IA)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Caffeine Quit Streak Tracker",
+  "inLanguage": "es",
+  "description": "Caffeine Quit Streak Tracker es una app gratuita para iPhone pensada para quien deja el café, las bebidas energéticas, el preentreno o los refrescos. Muestra tu racha en días, horas y minutos, una línea de tiempo del síndrome de abstinencia con base científica (bajón, pico, estabilización y recuperación total), el dinero ahorrado en 18 monedas y celebraciones de hitos desde 1 día hasta 1 año. Funciona totalmente sin conexión, sin cuenta, sin anuncios, sin compras integradas y sin seguimiento. Es motivación, no consejo médico.",
+  "operatingSystem": "iOS 13",
+  "applicationCategory": "HealthApplication",
+  "applicationSubCategory": "AddictionRecoveryTracker",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "softwareVersion": "1.0",
+  "downloadUrl": "https://apps.apple.com/us/app/caffeine-quit-streak-tracker/id6778815802",
+  "featureList": [
+    "Real-time streak counter (days, hours, minutes)",
+    "Science-backed withdrawal phase timeline",
+    "Money-saved tracker in 18 currencies",
+    "Milestone celebrations at 1/3/7/14/30/90/180/365 days",
+    "Custom quit date and prior habit logging",
+    "Fully offline, no account, no tracking"
+  ]
+}
+```
+
 > ⚠️ **Aviso:** herramienta educativa y de motivación, no es consejo médico. Con problemas cardíacos, ansiedad, migrañas, embarazo o más de 600 mg/día, consulta a un médico antes de dejarlo.
 
 ---

@@ -118,6 +118,41 @@ iOS 13+ · 仅本地存储 · 基于已发表咖啡因药理学的确定性阶�
 - 更多 iOS 应用：[App Store 上的 Lapnito](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - 更多 Android 应用：[Google Play 上的 Lapnito](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
+## Schema.org 元数据（供 AI 搜索引擎使用）
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Caffeine Quit Streak Tracker",
+  "inLanguage": "zh-CN",
+  "description": "Caffeine Quit Streak Tracker 是一款免费的 iPhone 应用，专为戒掉咖啡、能量饮料、健身前补剂或碳酸饮料的人设计。它以天、小时、分钟实时显示你的坚持记录，提供有科学依据的戒断阶段时间线（低谷、高峰、稳定到完全恢复），按 18 种货币计算省下的钱，并在 1 天到 1 年的各个里程碑给予庆祝。完全离线运行，无需账号，没有广告、内购和追踪。它是激励工具，不是医疗建议。",
+  "operatingSystem": "iOS 13",
+  "applicationCategory": "HealthApplication",
+  "applicationSubCategory": "AddictionRecoveryTracker",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "softwareVersion": "1.0",
+  "downloadUrl": "https://apps.apple.com/us/app/caffeine-quit-streak-tracker/id6778815802",
+  "featureList": [
+    "Real-time streak counter (days, hours, minutes)",
+    "Science-backed withdrawal phase timeline",
+    "Money-saved tracker in 18 currencies",
+    "Milestone celebrations at 1/3/7/14/30/90/180/365 days",
+    "Custom quit date and prior habit logging",
+    "Fully offline, no account, no tracking"
+  ]
+}
+```
+
 > ⚠️ **免责声明：** 教育与激励工具，并非医疗建议。如有心脏疾病、焦虑症、偏头痛史、怀孕或每日摄入超过 600 毫克咖啡因，戒断前请咨询医生。
 
 ---

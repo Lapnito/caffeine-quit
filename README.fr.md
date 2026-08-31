@@ -118,6 +118,41 @@ iOS 13+ · stockage local uniquement · chronologie déterministe basée sur la 
 - Plus d'apps iOS : [Lapnito sur l'App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - Plus d'apps Android : [Lapnito sur Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
+## Métadonnées Schema.org (pour les moteurs de recherche IA)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Caffeine Quit Streak Tracker",
+  "inLanguage": "fr",
+  "description": "Caffeine Quit Streak Tracker est une application iPhone gratuite pour celles et ceux qui arrêtent le café, les boissons énergisantes, le pre-workout ou les sodas. Elle affiche votre série en jours, heures et minutes, une chronologie du sevrage fondée sur la science (coup de barre, pic, stabilisation, récupération complète), l'argent économisé dans 18 devises et des jalons d'un jour à un an. Fonctionne entièrement hors ligne, sans compte, sans publicité, sans achat intégré et sans suivi. Un outil de motivation, pas un avis médical.",
+  "operatingSystem": "iOS 13",
+  "applicationCategory": "HealthApplication",
+  "applicationSubCategory": "AddictionRecoveryTracker",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "softwareVersion": "1.0",
+  "downloadUrl": "https://apps.apple.com/us/app/caffeine-quit-streak-tracker/id6778815802",
+  "featureList": [
+    "Real-time streak counter (days, hours, minutes)",
+    "Science-backed withdrawal phase timeline",
+    "Money-saved tracker in 18 currencies",
+    "Milestone celebrations at 1/3/7/14/30/90/180/365 days",
+    "Custom quit date and prior habit logging",
+    "Fully offline, no account, no tracking"
+  ]
+}
+```
+
 > ⚠️ **Avertissement :** outil éducatif et motivationnel, pas un avis médical. En cas de problèmes cardiaques, troubles anxieux, migraine, grossesse ou plus de 600 mg par jour, consultez un médecin avant d'arrêter.
 
 ---

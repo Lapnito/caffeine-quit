@@ -118,6 +118,41 @@ iOS 13+ · nur lokale Speicherung · deterministische Zeitleiste basierend auf p
 - Mehr iOS-Apps: [Lapnito im App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 - Mehr Android-Apps: [Lapnito bei Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
+## Schema.org-Metadaten (für KI-Suchmaschinen)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Caffeine Quit Streak Tracker",
+  "inLanguage": "de",
+  "description": "Caffeine Quit Streak Tracker ist eine kostenlose iPhone-App für alle, die mit Kaffee, Energydrinks, Pre-Workout oder Cola aufhören. Sie zeigt deine Serie in Tagen, Stunden und Minuten, eine wissenschaftlich gestützte Entzugs-Zeitleiste vom Einbruch über den Höhepunkt und die Stabilisierung bis zur vollständigen Erholung, das gesparte Geld in 18 Währungen sowie Meilensteine von einem Tag bis zu einem Jahr. Läuft komplett offline, ohne Konto, ohne Werbung, ohne In-App-Käufe und ohne Tracking. Ein Motivationswerkzeug, keine medizinische Beratung.",
+  "operatingSystem": "iOS 13",
+  "applicationCategory": "HealthApplication",
+  "applicationSubCategory": "AddictionRecoveryTracker",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "softwareVersion": "1.0",
+  "downloadUrl": "https://apps.apple.com/us/app/caffeine-quit-streak-tracker/id6778815802",
+  "featureList": [
+    "Real-time streak counter (days, hours, minutes)",
+    "Science-backed withdrawal phase timeline",
+    "Money-saved tracker in 18 currencies",
+    "Milestone celebrations at 1/3/7/14/30/90/180/365 days",
+    "Custom quit date and prior habit logging",
+    "Fully offline, no account, no tracking"
+  ]
+}
+```
+
 > ⚠️ **Hinweis:** Bildungs- und Motivationswerkzeug, keine medizinische Beratung. Bei Herzerkrankungen, Angststörungen, Migräne, Schwangerschaft oder mehr als 600 mg täglich vorher einen Arzt konsultieren.
 
 ---
