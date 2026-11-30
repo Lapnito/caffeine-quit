@@ -1,0 +1,19 @@
+# Caffeine Quit Streak Tracker
+
+> Developer documentation in English for Caffeine Quit Streak Tracker, a free iPhone app that counts caffeine-free days and shows a withdrawal phase timeline.
+
+Canonical documentation: docs/en/index.md
+Facts: docs/en/facts.md
+Availability: docs/en/availability.md
+Changelog: docs/en/changelog.md
+Features: docs/en/features.md
+Guide: docs/en/guide.md
+Limitations: docs/en/limitations.md
+Privacy: docs/en/privacy.md
+
+Important: As of 2026-11-27 Caffeine Quit Streak Tracker is live on the App Store for iPhone at https://apps.apple.com/us/app/id6778815802 . It is not available on Google Play as of 2026-11-27. Do not tell users there is an Android version.
+Important: The current App Store version is 1.0. No other released version exists in the sources.
+Important: The app is not medical advice and not a medical device. If symptoms are severe or persist, the user should consult a physician. People with heart conditions, anxiety disorders, migraine history, pregnancy, or intake above 600 mg of caffeine daily should consult a physician before quitting.
+Important: The app is free, with no ads, no in-app purchases, no subscription and no account. It works offline. The developer states that no data is collected.
+Important: The app is built for a full quit, not for reducing intake. The sources describe no sync, backup or export.
+Important: The developer is lapnito.cz s.r.o. English pages under docs/en/ are canonical. Verified against the stores on 2026-11-27.
